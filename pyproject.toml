@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nextsheet"
+version = "0.1.0"
+description = "Follow the papyrus sheet behind a surface that is already traced, from the CT scan alone"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.14"
+# vesuvius, from ScrollPrize/villa, reads the scans and has to be installed as the README says
+dependencies = ["numpy", "scipy", "tifffile", "pillow", "torch", "huggingface-hub"]
+
+[tool.setuptools.packages.find]
+include = ["nextsheet*"]
+
+[tool.setuptools.package-data]
+"nextsheet.reader_v5" = ["LICENSE"]

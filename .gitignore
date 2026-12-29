@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+scan_cache/
+out/
+*.pt
+*.npy
+bench/results/*.png
